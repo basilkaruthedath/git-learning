@@ -1,0 +1,9 @@
+Hello GitHub!
+
+This is my first Git learning project.
+
+I am learning:
+1. Git
+2. GitHub
+3. Repositories
+4. Commits
